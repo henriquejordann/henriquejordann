@@ -47,6 +47,28 @@ Aqui você encontrará laboratórios, projetos, automações e documentação da
 - Proxmox VE
 - pfSense
 
+## 🏅 Certificações e Learning Paths
+
+### Microsoft
+
+- ✅ Microsoft Certified: Azure Fundamentals (AZ-900)
+- ✅ Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)
+- 🎯 Microsoft Certified: Security Operations Analyst Associate (SC-200) *(em preparação)*
+
+### Fortinet
+
+- ✅ Fortinet Certified Associate (FCA) *(equivalente ao antigo NSE 1, NSE 2 e NSE 3)*
+
+### Let's Defend
+
+- ✅ SOC Analyst Learning Path
+- ✅ Incident Responder Learning Path
+
+### Outras Certificações e Treinamentos
+
+- ✅ Hack & Fix - Certified Phishing Prevention Specialist (CPPS)
+- ✅ AttackIQ Academy – Foundations of Operationalizing MITRE ATT&CK v13
+
 ## 📚 Atualmente estudando
 
 - Microsoft SC-200
